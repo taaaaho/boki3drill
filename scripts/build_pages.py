@@ -68,6 +68,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 
 SUPPORT = f"""<h2>サポート</h2>
 <p class="appstore"><a class="appstore-btn" href="{APP_STORE}">App Storeでダウンロード</a></p>
+<p>試験の概要・2027年4月の改定・合格率とアプリの紹介は、<a href="https://takeiho.com/apps/boki3/">簿記3級ドリルのページ(takeiho.com)</a>にまとめています。</p>
 <p>「{APP}」をご利用いただきありがとうございます。日商簿記検定3級のネット試験・統一試験に対応し、第1問の仕訳から第2問・第3問(精算表・財務諸表)まで本番と同じ形式で練習できる学習アプリです。</p>
 
 <div class="card">
