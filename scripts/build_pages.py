@@ -9,6 +9,8 @@ from urllib.parse import quote
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 APP = "簿記3級ドリル（非公式）"
+APP_ID = "6822749587"
+APP_STORE = f"https://apps.apple.com/jp/app/id{APP_ID}"
 MAIL = "appfactorycloud@gmail.com"
 UPDATED = "2026年10月14日"
 MAIL_SUBJECT = quote("【簿記3級ドリル】お問い合わせ")
@@ -27,6 +29,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id={APP_ID}">
 <title>{title} | {APP}</title>
 <meta name="description" content="{desc}">
 <link rel="icon" href="icon.png">
@@ -64,6 +67,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 
 
 SUPPORT = f"""<h2>サポート</h2>
+<p class="appstore"><a class="appstore-btn" href="{APP_STORE}">App Storeでダウンロード</a></p>
 <p>「{APP}」をご利用いただきありがとうございます。日商簿記検定3級のネット試験・統一試験に対応し、第1問の仕訳から第2問・第3問(精算表・財務諸表)まで本番と同じ形式で練習できる学習アプリです。</p>
 
 <div class="card">
